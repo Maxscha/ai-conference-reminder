@@ -30,16 +30,6 @@
         "conferenceTime": "May 9-14 (in-person) and 6-7 (virtual), 2027"
     },
     {
-        "name": "CPAL 2027",
-        "shortcut": "CPAL",
-        "location": "Tokyo, Japan",
-        "deadline": "2026-12-12T23:59:59.000-12:00",
-        "url": "https://cpal.cc/",
-        "abstractDeadline": null,
-        "note": "",
-        "conferenceTime": "March 23-26, 2027"
-    },
-    {
         "name": "CVC 2027",
         "shortcut": "CVC",
         "location": "Amsterdam, Netherlands",
@@ -78,6 +68,16 @@
         "abstractDeadline": "2027-01-18T23:59:59.000-12:00",
         "note": "",
         "conferenceTime": "July 12-16, 2027"
+    },
+    {
+        "name": "ICANN 2027",
+        "shortcut": "ICANN",
+        "location": "Linköping, Sweden",
+        "deadline": "2027-03-16T23:59:59.000-12:00",
+        "url": "https://e-nns.org/icann2027/",
+        "abstractDeadline": null,
+        "note": "",
+        "conferenceTime": "August 24-27, 2027"
     },
     {
         "name": "ICDAR 2027",
