@@ -33,7 +33,7 @@
         "name": "CVC 2027",
         "shortcut": "CVC",
         "location": "Amsterdam, Netherlands",
-        "deadline": "2026-12-15T23:59:59.000-12:00",
+        "deadline": "2027-01-15T23:59:59.000-12:00",
         "url": "https://saiconference.com/CVC",
         "abstractDeadline": null,
         "note": "",
@@ -128,16 +128,6 @@
         "abstractDeadline": null,
         "note": "",
         "conferenceTime": "June 14 - 18, 2027"
-    },
-    {
-        "name": "IntelliSys 2027",
-        "shortcut": "IntelliSys",
-        "location": "Amsterdam, Netherlands",
-        "deadline": "2026-12-15T23:59:59.000-12:00",
-        "url": "https://saiconference.com/IntelliSys",
-        "abstractDeadline": null,
-        "note": "",
-        "conferenceTime": "September 2-3, 2027"
     },
     {
         "name": "NAACL 2027",
